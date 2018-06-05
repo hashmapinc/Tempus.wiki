@@ -22,3 +22,5 @@ In general, the following became clear while developing:
 While the library is fully able to solve the problem of interactive relationship editing, it requires a ton of code to accomplish the UI we've envisioned. The question now is not regarding the feasibility of jsPlumb, but of the accuracy of our Personas and User Stories.
 
 I think the best approach is working with a less flexible, simpler library to implement an MVP for user testing and iterate our way to jsPlumb if/when we decide it's the right way to go.
+
+[Here is a collection of viable alternatives to jsPlumb](https://stackoverflow.com/questions/7034/graph-visualization-library-in-javascript)
